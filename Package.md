@@ -9,7 +9,4 @@ Binary crates are programs you can compile to an executable that you can run(e.g
 ## library crate
 - the default: Most of the time when Rustaceans say “crate”, they mean library crate
 
-Provision
-- `cargo new ${name} --lib`
-
 # Cargo: the package manager
