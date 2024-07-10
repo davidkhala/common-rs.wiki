@@ -1,0 +1,13 @@
+# crate: the rust package
+A crate is the smallest amount of code that the Rust compiler considers at a time.
+- Crates can contain modules, and the modules may be defined in other files that get compiled with this crate
+
+## binary crate 
+Binary crates are programs you can compile to an executable that you can run(e.g. a command-line program or a server)
+- `fn main(){}` is required
+
+## library crate
+- the default: Most of the time when Rustaceans say “crate”, they mean library crate
+
+
+# Cargo: the package manager
