@@ -1,7 +1,8 @@
-# inline test
+# native test
 ```
 #[cfg(test)]
 mod tests {
+// other package used only for testing
     use super::*;
 
     #[test]
@@ -11,3 +12,5 @@ mod tests {
 }
 
 ```
+
+run by `cargo test`
